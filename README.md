@@ -1,93 +1,46 @@
-<div align="center">
+# Ayhan Krala
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Ayhan+Krala;Web+Developer+%26+Designer;Founder+at+Prime+Digital;Modern+Websites+in+3-7+Days)
+**Prime Digital · Burgas**
 
-![Profile views](https://komarev.com/ghpvc/?username=AyhanKrala&color=00D4FF&style=flat-square)
+Web Developer & Designer — modern web siteleri ve dijital düğün davetiyeleri yapıyorum.
 
-[![Website](https://img.shields.io/badge/Website-primewebbg.netlify.app-00D4FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://primewebbg.netlify.app/)
-[![Instagram](https://img.shields.io/badge/Instagram-%40_prime_digital__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_prime_digital__)
-[![Email](https://img.shields.io/badge/Email-ayhankrali99@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayhankrali99@gmail.com)
+## 🚀 Projelerim
 
-</div>
+### 🌐 Prime Digital
+Kurucusu olduğum ajans — kurumsal siteler ve dijital davetiyeler, Burgas, Bulgaristan.
+🔗 [primewebbg.netlify.app](https://primewebbg.netlify.app/)
 
----
+### 💍 Düğün Davetiyesi Şablonları
+Sinematik, satılabilir davetiye şablonları — 5 tema: Türk Saray Kapısı, Yeşil Bahçe, Deniz & Plaj, Zarf, Ateş Böceği.
+🔗 [dugun-davetiyesi-sablonu](https://github.com/AyhanKrala/dugun-davetiyesi-sablonu) · [⭐ Yıldız ver](https://github.com/AyhanKrala/dugun-davetiyesi-sablonu)
 
-## 👨‍💻 About Me
+### 🏨 St George Guest House — Demo
+Otel demo sitesi — odalar, fiyat hesaplayıcı, rezervasyon formu.
+🔗 [st-george-guest-house-pomorie.ai.studio](https://st-george-guest-house-pomorie.ai.studio/)
 
-- 🔭 Founder of **[Prime Digital](https://primewebbg.netlify.app/)** — I build modern, fast websites for businesses and cinematic digital wedding invitations
-- 💻 Web Developer & Designer based in **Burgas, Bulgaria**
-- 🌱 Currently learning **ASP.NET Core** and **AI**
-- 💼 Junior Java Developer
-- ⚡ My websites are delivered in **3–7 days** — designed mobile-first, built to bring customers
+## 🛠️ Teknolojiler
 
----
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## 🛠️ Tech Stack
+## 🎯 Hedef
+Bulgaristan'ın en iyi yazılımcılarından biri olmak — her gün kod yazarak, gerçek projeler yaparak.
 
-<div align="center">
-
-![Skills](https://skillicons.dev/icons?i=js,ts,react,vite,html,css,java,dotnet,git,github&theme=dark)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Ayhan's GitHub stats](https://github-readme-stats.vercel.app/api?username=AyhanKrala&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AyhanKrala&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AyhanKrala&theme=tokyonight&hide_border=true)
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=AyhanKrala&theme=tokyonight&no-frame=true&row=1&column=6)
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it is | Tech |
-|---|---|---|
-| [🌐 Prime Digital](https://primewebbg.netlify.app/) | My agency site — corporate websites & digital invitations | React, TypeScript, Vite |
-| [💍 Digital Wedding Invitations](https://github.com/AyhanKrala/dugun-davetiyesi-sablonu) | Cinematic, sellable invitation templates — 5 themes | HTML, CSS, JS |
-| [🏨 St. George Guest House](https://st-george-guest-house-pomorie.ai.studio/) | Demo hotel site — rooms, price calculator, booking form | Web |
-| [💈 Barber Shop Website](https://github.com/AyhanKrala/Barber-M81) | Website for a barbershop | Web |
-
-### 💍 Wedding Invitation Templates
-
-Five cinematic themes, each one a complete film-like experience — names, date and venue editable from a single config:
-
-- 🏰 **Turkish Palace Door** — Çırağan Palace
-- 🌿 **Green Garden** — open-air field wedding
-- 🌊 **Sea & Beach** — sunset, waves, candlelit table
-- ✉️ **Envelope** — a letter that opens into the invitation
-- ✨ **Firefly** — a glowing night garden
-
----
-
-## 🎯 What I Do
-
-- 🏢 **Corporate websites** — fast, modern, mobile-first
-- 🔄 **Website redesign** — a fresh look, same domain
-- 💍 **Digital wedding invitations** — cinematic and sellable
-- ⚡ **Fast delivery** — most sites ready in 3–7 days
-
----
-
-## 📫 Connect With Me
+## 📫 İletişim
 
 - 🌐 Website: [primewebbg.netlify.app](https://primewebbg.netlify.app/)
 - 📸 Instagram: [@_prime_digital__](https://www.instagram.com/_prime_digital__)
 - 📧 Email: [ayhankrali99@gmail.com](mailto:ayhankrali99@gmail.com)
-- 💼 LinkedIn: Ayhan Krala
 
 ---
 
-<div align="center">
+👉 Prime Digital'i gör: [primewebbg.netlify.app](https://primewebbg.netlify.app/)
 
-⭐️ From Burgas, Bulgaria — building the web, one site at a time.
-
-</div>
+⭐ Beğendiysen projelerime yıldız bırak!
